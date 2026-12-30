@@ -3,7 +3,7 @@
 
 <h1>Hi there, I'm <span style="color:#58a6ff">Ahtesham Ibne Mostafa</span> 👋</h1>
 
-<p><em>Computer Science Undergraduate | AI/ML Researcher | Signal & NLP Enthusiast | Full-Stack Developer</em></p>
+<p><em>Data Science Postgraduate | AI/ML Researcher | Signal & NLP Enthusiast | Full-Stack Developer</em></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Final+Year+CSE+Student+@+Brac+University;AI+%7C+Signal+Processing+%7C+NLP+Engineer;Always+learning+%E2%9A%A1+Always+building" alt="Typing SVG" />
 
