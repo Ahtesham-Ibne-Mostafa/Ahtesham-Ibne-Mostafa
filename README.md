@@ -5,7 +5,7 @@
 
 <p><em>Data Science Postgraduate | AI/ML Researcher | Signal & NLP Enthusiast | Full-Stack Developer</em></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Final+Year+CSE+Student+@+Brac+University;AI+%7C+Signal+Processing+%7C+NLP+Engineer;Always+learning+%E2%9A%A1+Always+building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Postgraduate+Data+Science+Student+@+Brac+University;AI+%7C+Signal+Processing+%7C+NLP+Engineer;Always+learning+%E2%9A%A1+Always+building" alt="Typing SVG" />
 
 </div>
 
