@@ -13,7 +13,7 @@
 
 ## 🔬 About Me
 
-🚀 I’m a final-year CSE undergraduate at **Brac University**, diving deep into:
+🚀 I’m a Postgraduate Data Science Student at **Brac University**, diving deep into:
 
 - 🔎 AI, Machine Learning, Deep Learning  
 - ❤️ Biomedical Signal Processing (ECG, EEG)  
